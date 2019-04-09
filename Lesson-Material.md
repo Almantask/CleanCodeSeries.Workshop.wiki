@@ -18,3 +18,15 @@ Common misconceptions about OOP. What is OOP really? OOP is POO. The four pillar
 
 [VOD](https://youtu.be/m-LXbkrQ1PY)
 ## Lesson 4: SOLID
+Analysis of each letter of SOLID. Why do we need SOLID?
+
+[Slides](https://docs.google.com/presentation/d/1XN7LIqd3sLBR1Jbty1J6G14xouvr6YWXh23cKPkxHZg/edit?usp=sharing)
+
+[VOD](https://www.twitch.tv/videos/406595525)
+## Lesson 5: Objects and Data Structures
+What is DTO? What is POCO? Access modifiers in detail. Law of Demeter. Data validation.
+
+[Slides](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
+
+[VOD]
+
