@@ -43,6 +43,7 @@ What indicates that our code has some "rotten" or "rotting" places? What is a co
 [Slides P1](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
 [Slides P2](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
 [Slides P3](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
+
 [VOD]
 
 ## Lesson 8: Testing
