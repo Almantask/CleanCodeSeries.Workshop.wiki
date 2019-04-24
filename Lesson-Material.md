@@ -30,3 +30,24 @@ What is DTO? What is POCO? Access modifiers in detail. Law of Demeter. Data vali
 
 [VOD]
 
+## Lesson 6: Design Rules
+What are common general rules for having a clean code and clean design? What are boundaries and how do we build them? How to use code which you don't yet have. How to treat and expose your own code? How to make code flexible, yet simple? Common design patterns and the things they have in common. Remembering the best practices.
+
+[Slides](https://docs.google.com/presentation/d/1Yq1kfLncBZcQ04bSjjrYseRp6_IRwgHNlTPLVH2HySA/edit?usp=sharing)
+
+[VOD](https://youtu.be/O8kb68I5dUM)
+
+## Lesson 7: Code Smells
+What indicates that our code has some "rotten" or "rotting" places? What is a code smell? 22 code smells: symptoms and their treatment. Anaemic vs Rich domain models. 
+
+[Slides P1](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
+[Slides P2](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
+[Slides P3](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
+[VOD]
+
+## Lesson 8: Testing
+Why do we need to test our code? How does it help? What types of testing are there? How to automate testing. Unit tests, integration tests, functional tests, UI tests. Black box and White box testing. What should and shouldn't be tested.
+
+[Slides]
+
+[VOD]
