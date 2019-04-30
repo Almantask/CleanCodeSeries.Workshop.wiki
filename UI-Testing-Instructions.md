@@ -45,7 +45,21 @@ In my case it was a custom winforms application- calculator. I was using xUnit.
 ```
 
 6) Setup test case
+```cs
+// Finds element by text rendered.
+            _driver.FindElementByName("1").Click();
+            _driver.FindElementByName("+").Click();
+            _driver.FindElementByName("2").Click();
+            _driver.FindElementByName("=").Click();
 
+            // Finds element by control id.
+            var result = _driver.FindElementByAccessibilityId("TextBoxResult");
+
+            Assert.Equal("3", result.Text);
+
+            _driver.FindElementByName("C").Click();
+            Assert.Equal("", result.Text);
+```
 7) Work with it!
 
 Extra: it makes your life easier if you know what you need to select. There exists a similar browser-like selector for desktop applications. You will need [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk) for it. The inspector folder can be found in the following directory: C:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x64
