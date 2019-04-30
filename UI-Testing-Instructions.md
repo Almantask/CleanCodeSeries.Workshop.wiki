@@ -1,10 +1,12 @@
 # UI Testing
 
 ## Web Testing
-
-
+1) Add the following packages to your project: 
+Selenium.WebDriver
+Selenium.WebDriver.ChromeDriver (or other driver for the browser you use)
+2) 
+P.S. Tor browser is also supported. All you need to do, is to target the firefox.exe (within tor browser installation directory) which listens on a specific port
 ## Desktop Testing
-### Instructions
 1) Download [desktop actions recorder](https://github.com/Microsoft/WinAppDriver/releases/download/v1.1/WindowsApplicationDriver.msi)
 2) Run WinAppDriver.exe. If nothing happens, you got an error. The most likely cause of that is that you need to enable developer settings. If it's running, skip to step 5. If it works you should see the following:
 
