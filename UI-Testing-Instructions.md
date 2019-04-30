@@ -2,8 +2,11 @@
 
 ## Web Testing
 1) Add the following packages to your project: 
+
 Selenium.WebDriver
+
 Selenium.WebDriver.ChromeDriver (or other driver for the browser you use)
+
 2) Test setup
 ```cs
 public class SeleniumDriverFixture:IDisposable
