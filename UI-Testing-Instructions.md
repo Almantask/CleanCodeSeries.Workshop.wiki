@@ -13,7 +13,7 @@
 3) Go to windows settings and open the for developers sections. Mark the developer mode.
 
 ![[images/if all good appium.PNG]]
-![](images/if all good appium.PNG)
+![](https://raw.githubusercontent.com/wiki/images/if all good appium.PNG)
 
 4) If it's still not working, try running WinAppDriver.exe from cmd. You will at least be able to see the exact error as the console window will not terminate immediatly.
 5) Do a test setup
