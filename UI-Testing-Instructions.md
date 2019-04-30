@@ -7,9 +7,9 @@
 ### Instructions
 1) Download [desktop actions recorder](https://github.com/Microsoft/WinAppDriver/releases/download/v1.1/WindowsApplicationDriver.msi)
 2) Run WinAppDriver.exe. If nothing happens, you got an error. The most likely cause of that is that you need to enable developer settings. If it's running, skip to step 5. If it works you should see the following:
-![WindowsApplicationDriver.exe works!](https://drive.google.com/file/d/1DNLJuh4mXbG4sWYbCJwkWZhwLLuv5b_f/view?usp=sharing)
+![WindowsApplicationDriver.exe works!](https://ibb.co/PWCfQ9s)
 3) Go to windows settings and open the for developers sections. Mark the developer mode.
-![For Developer Settings.](https://drive.google.com/file/d/1Byk9CA54vQerE7cq0jPaHtbjvkK3zFuV/view?usp=sharing)
+![For Developer Settings.](https://ibb.co/NrdzZZ2)
 4) If it's still not working, try running WinAppDriver.exe from cmd. You will at least be able to see the exact error as the console window will not terminate immediatly.
 5) Do a test setup
 6) Setup test case
