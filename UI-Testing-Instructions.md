@@ -170,7 +170,7 @@ https://cdn1.imggmi.com/uploads/2019/4/30/5b8a9bc36007b590c514ac9b3dc23055-full.
 
 ## Recorded Web UI Tests
 ### Katalon Recorder
-1) Get extension to your browser. For example Chrome:
+1) Get extension to your browser. For example Chrome: https://chrome.google.com/webstore/detail/katalon-recorder/ljdobmomdgdljniojadhoplhkpialdid
 2) Open extension and record (that's really it :D)
 3) If you want assert, you can right click on some element and choose one of the foolwing:
 https://cdn1.imggmi.com/uploads/2019/5/2/54cc04eb17f11cda7d0cf7b4e4298ae8-full.png
