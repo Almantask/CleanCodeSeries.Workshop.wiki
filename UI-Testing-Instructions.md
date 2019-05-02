@@ -168,7 +168,7 @@ Extra: it makes your life easier if you know what you need to select. There exis
 Try checking multiple version, because it is usually in the newest version (in my case 10.0.18362.0 has it, but not 10.0.16299.0)
 https://cdn1.imggmi.com/uploads/2019/4/30/5b8a9bc36007b590c514ac9b3dc23055-full.png
 
-##Recorded Web UI Tests
+## Recorded Web UI Tests
 ### Katalon Recorder
 1) Get extension to your browser. For example Chrome:
 2) Open extension and record (that's really it :D)
