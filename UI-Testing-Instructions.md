@@ -167,3 +167,11 @@ In my case it was a custom winforms application- calculator. I was using xUnit.
 Extra: it makes your life easier if you know what you need to select. There exists a similar browser-like selector for desktop applications. You will need [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk) for it. The inspector folder can be found in the following directory: C:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x64
 Try checking multiple version, because it is usually in the newest version (in my case 10.0.18362.0 has it, but not 10.0.16299.0)
 https://cdn1.imggmi.com/uploads/2019/4/30/5b8a9bc36007b590c514ac9b3dc23055-full.png
+
+##Recorded Web UI Tests
+### Katalon Recorder
+1) Get extension to your browser. For example Chrome:
+2) Open extension and record (that's really it :D)
+3) If you want assert, you can right click on some element and choose one of the foolwing:
+https://cdn1.imggmi.com/uploads/2019/5/2/54cc04eb17f11cda7d0cf7b4e4298ae8-full.png
+4) Save the test suite as recorded suite or export to some of the more common languages (java, C#, python)..
