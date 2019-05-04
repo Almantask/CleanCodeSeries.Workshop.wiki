@@ -1,7 +1,7 @@
 # Web Testing
 1) Add the following packages to your project: 
 
-Selenium.WebDriver
+``Selenium.WebDriver``
 
 Selenium.WebDriver.ChromeDriver (or other driver for the browser you use)
 
