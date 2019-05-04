@@ -110,11 +110,11 @@ P.S. Tor browser is also supported. All you need to do, is to target the firefox
 1) Download [desktop actions recorder](https://github.com/Microsoft/WinAppDriver/releases/download/v1.1/WindowsApplicationDriver.msi)
 2) Run WinAppDriver.exe. If nothing happens, you got an error. The most likely cause of that is that you need to enable developer settings. If it's running, skip to step 5. If it works you should see the following:
 
-https://docs.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development
+![](image/UITesting-WinAppDriver.png)
 
 3) Go to windows settings and open the for developers sections. Mark the developer mode.
 
-https://cdn1.imggmi.com/uploads/2019/4/30/5caa1dc7d57cc83c59ea432ddb594735-full.png
+![](image/ForDeveloper.JPG)
 
 4) If it's still not working, try running WinAppDriver.exe from cmd. You will at least be able to see the exact error as the console window will not terminate immediatly.
 5) Do a test setup
@@ -166,12 +166,15 @@ In my case it was a custom winforms application- calculator. I was using xUnit.
 
 Extra: it makes your life easier if you know what you need to select. There exists a similar browser-like selector for desktop applications. You will need [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk) for it. The inspector folder can be found in the following directory: C:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x64
 Try checking multiple version, because it is usually in the newest version (in my case 10.0.18362.0 has it, but not 10.0.16299.0)
-https://cdn1.imggmi.com/uploads/2019/4/30/5b8a9bc36007b590c514ac9b3dc23055-full.png
+
+![](image/InspectExe.JPG)
 
 ## Recorded Web UI Tests
 ### Katalon Recorder
 1) Get extension to your browser. For example Chrome: https://chrome.google.com/webstore/detail/katalon-recorder/ljdobmomdgdljniojadhoplhkpialdid
 2) Open extension and record (that's really it :D)
 3) If you want assert, you can right click on some element and choose one of the foolwing:
-https://cdn1.imggmi.com/uploads/2019/5/2/54cc04eb17f11cda7d0cf7b4e4298ae8-full.png
+
+![](image/KatalonAssert.png)
+
 4) Save the test suite as recorded suite or export to some of the more common languages (java, C#, python)..
