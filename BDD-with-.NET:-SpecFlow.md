@@ -73,3 +73,6 @@ Inside the opened feature file, right click Generate Step Definitions. Select wh
 
 
 7) Run tests
+
+8) Enjoy the results :)
+![](images/Results.JPG)
