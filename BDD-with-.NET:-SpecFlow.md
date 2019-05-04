@@ -2,15 +2,18 @@
 1) Install SpecFlow extension to visual studio.
 
 
-2) Add the nugets:
+2) Create a test project and add the needed nugets:
 1. SpecFlow
 2. SpecFlow.Tools.MSBuild.Generation
 3. SpecRun.SpecFlow
+
 https://ibb.co/W5hHTXJ
 
 
 3) Create new feature
+
 https://ibb.co/m6gNvwX
+
 Feature- just a description of your tests
 * Scenario- test steps
 * Given- setup input
@@ -32,6 +35,7 @@ Scenario: Greet Person
 
 
 4) Generate template skeleton for your test
+
 https://ibb.co/K6XtybZ
 Inside the opened feature file, right click Generate Step Definitions. Select what you want and hit ok.
 
