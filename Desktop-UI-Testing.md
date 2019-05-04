@@ -55,7 +55,7 @@ In my case it was a custom winforms application- calculator. I was using xUnit.
             Assert.Equal("", result.Text);
 ```
 7) Work with it!
-![](gifs/UI Testing.gif)
+![](gifs/Calculator-UI-Test.gif)
 
 Extra: it makes your life easier if you know what you need to select. There exists a similar browser-like selector for desktop applications. You will need [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk) for it. The inspector folder can be found in the following directory: C:\Program Files (x86)\Windows Kits\10\bin\10.0.18362.0\x64
 Try checking multiple version, because it is usually in the newest version (in my case 10.0.18362.0 has it, but not 10.0.16299.0)
