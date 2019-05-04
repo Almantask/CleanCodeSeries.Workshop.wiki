@@ -37,6 +37,7 @@ Scenario: Greet Person
 4) Generate template skeleton for your test
 
 https://ibb.co/K6XtybZ
+
 Inside the opened feature file, right click Generate Step Definitions. Select what you want and hit ok.
 
 
