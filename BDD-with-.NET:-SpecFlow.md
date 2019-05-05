@@ -13,8 +13,8 @@
 
 ![](images/FEature.JPG)
 
-Feature- just a description of your tests
-* Scenario- test steps
+*Feature*- just a description of your tests. First half of key to BDD
+**Scenario**- test steps-is the second half of key for BDD
 * Given- setup input
 * When- method call
 * Then- assert
