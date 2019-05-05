@@ -7,12 +7,11 @@
 2. SpecFlow.Tools.MSBuild.Generation
 3. SpecRun.SpecFlow
 
-![](images/Defitions.JPG)
-
+![](images/FEature.JPG)
 
 3) Create new feature
 
-![](images/FEature.JPG)
+![](images/SpecflowNugets.JPG)
 
 Feature- just a description of your tests
 * Scenario- test steps
@@ -36,7 +35,7 @@ Scenario: Greet Person
 
 4) Generate template skeleton for your test
 
-![](images/SpecflowNugets.JPG)
+![](images/Defitions.JPG)
 
 Inside the opened feature file, right click Generate Step Definitions. Select what you want and hit ok.
 
