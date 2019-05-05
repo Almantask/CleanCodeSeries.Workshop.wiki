@@ -7,11 +7,11 @@
 2. SpecFlow.Tools.MSBuild.Generation
 3. SpecRun.SpecFlow
 
-![](images/FEature.JPG)
+![](images/SpecflowNugets.JPG)
 
 3) Create new feature
 
-![](images/SpecflowNugets.JPG)
+![](images/FEature.JPG)
 
 Feature- just a description of your tests
 * Scenario- test steps
