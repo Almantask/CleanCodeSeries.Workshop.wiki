@@ -44,11 +44,12 @@ What indicates that our code has some "rotten" or "rotting" places? What is a co
 [Slides P2](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
 [Slides P3](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
 
-[VOD]
+[VOD P1.1](https://youtu.be/t-xv8qASh7k)
+[VOD P1.2](https://youtu.be/18d8eNyw6XM)
 
 ## Lesson 8: Testing
 Why do we need to test our code? How does it help? What types of testing are there? How to automate testing. Unit tests, integration tests, functional tests, UI tests. Black box and White box testing. What should and shouldn't be tested.
 
-[Slides]
+[Slides](https://docs.google.com/presentation/d/1a26nojO3H0by_RVZy3GLq5abcQJuFsja1DQPlrf0Idk/edit?usp=sharing)
 
-[VOD]
+[VOD](https://youtu.be/02Euvc7ttL4)
