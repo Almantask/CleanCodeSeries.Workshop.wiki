@@ -6,6 +6,7 @@
 1. SpecFlow
 2. SpecFlow.Tools.MSBuild.Generation
 3. SpecRun.SpecFlow
+4. NUnit
 
 ![](images/SpecflowNugets.JPG)
 
