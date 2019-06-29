@@ -40,9 +40,8 @@ What are common general rules for having a clean code and clean design? What are
 ## Lesson 7: Code Smells
 What indicates that our code has some "rotten" or "rotting" places? What is a code smell? 22 code smells: symptoms and their treatment. Anaemic vs Rich domain models. 
 
-[Slides P1](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
-[Slides P2](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
-[Slides P3](https://docs.google.com/presentation/d/1LienFR8kZuuEpA3bGMfcwqYQbJzpYM1J0oEYCO0-cZk/edit?usp=sharing)
+[Slides P1](https://docs.google.com/presentation/d/1zv4iC6BzOUlvgYZMdGMDkmCb8tquV6mdwTYINb9yjhY/edit?usp=sharing)
+[Slides P2](https://docs.google.com/presentation/d/16BMbozImEz3VDIskjazV_mq6TtHUWk7CsGqdlqGuTNI/edit?usp=sharing)
 
 [VOD P1.1](https://youtu.be/t-xv8qASh7k)
 [VOD P1.2](https://youtu.be/18d8eNyw6XM)
