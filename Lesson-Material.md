@@ -16,7 +16,7 @@ Common misconceptions about OOP. What is OOP really? OOP is POO. The four pillar
 
 [Slides](https://docs.google.com/presentation/d/1-hv4q_4c49p6uqrTZ4tBrV9SU59J4DH7t3mGiGUh7zM/edit?usp=sharing)
 
-[VOD(https://youtu.be/PrH2X5W1sMA)
+[VOD](https://youtu.be/PrH2X5W1sMA)
 ## Lesson 4: SOLID
 Analysis of each letter of SOLID. Why do we need SOLID?
 
